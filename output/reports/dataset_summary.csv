@@ -1,0 +1,4 @@
+split,images,boxes,background_images
+train,405,1135,0
+valid,39,39,0
+test,19,19,0

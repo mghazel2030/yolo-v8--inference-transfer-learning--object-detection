@@ -1,0 +1,7 @@
+path: C:\1001-New-Prof-Dev\04-YouTube\02--Object-Detection\02-YOLO8\03-Code\Final-Yolov8-Hamster-Det-Transfer-Learning\Dataset\hamster
+train: train/images
+val: valid/images
+test: test/images
+nc: 1
+names:
+- hamster

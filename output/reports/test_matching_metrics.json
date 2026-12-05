@@ -1,0 +1,10 @@
+{
+  "tp": 14,
+  "fp": 23,
+  "fn": 5,
+  "precision": 0.3783783783783784,
+  "recall": 0.7368421052631579,
+  "f1": 0.5,
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.5
+}

@@ -1,0 +1,18 @@
+# Python 3.10+; select compatible torch/torchvision wheels for CPU or CUDA.
+# Historical environment: Python 3.13.9, torch 2.13.0+cpu, ultralytics 8.4.154 (reported by archive).
+# These ranges are proposed, not a tested lockfile. Run pip check after installation.
+ultralytics>=8.2,<9
+torch>=2.2,<3
+torchvision>=0.17,<1
+# Numeric analysis and reporting
+numpy>=1.26,<3
+pandas>=2,<3
+# Visualization and image handling
+matplotlib>=3.7,<4
+Pillow>=10,<13
+# Dataset configuration and progress
+PyYAML>=6,<7
+tqdm>=4.66,<5
+# Local notebook environment
+jupyterlab>=4,<5
+ipykernel>=6,<8

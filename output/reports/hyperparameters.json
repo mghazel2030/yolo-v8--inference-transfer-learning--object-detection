@@ -1,0 +1,13 @@
+{
+  "weights": "yolov8n.pt",
+  "epochs": 2,
+  "batch": 8,
+  "imgsz": 640,
+  "lr0": 0.01,
+  "weight_decay": 0.0005,
+  "patience": 10,
+  "freeze": 0,
+  "confidence": 0.25,
+  "match_iou": 0.5,
+  "seed": 42
+}
